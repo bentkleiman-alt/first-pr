@@ -8,6 +8,6 @@ I'm learning how to use Git and GitHub. This repo tracks my progress.
 
 ## Goals
 
-- Lern how to make commits
+- Learn how to make commits
 - Understand branching
 - Open my first pull request
